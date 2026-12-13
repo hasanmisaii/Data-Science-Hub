@@ -62,6 +62,8 @@ nav:
       - Clustering: 05-statistical-modeling-ml/clustering.md
       - Dimensionality Reduction: 05-statistical-modeling-ml/dimensionality-reduction.md
       - Anomaly Detection: 05-statistical-modeling-ml/anomaly-detection.md
-  - 06 Deep Learning: 06-deep-learning-ai/index.md
+  - 06 Deep Learning:
+      - Overview: 06-deep-learning-ai/index.md
+      - Neural Networks Cheat Sheet: 06-deep-learning-ai/neural-networks.md
   - 07 MLOps: 07-mlops-storytelling/index.md
   - Playbooks: playbooks/index.md

@@ -7,6 +7,9 @@ tags:
 
 # 06 Deep Learning & Modern AI
 
+## Task & Architecture Cheat Sheets
+* **[Neural Networks Cheat Sheet](neural-networks.md)** — Forward/backward pass intuition, activation functions, loss functions, optimizers, architecture selector, debugging guide, and a runnable PyTorch example.
+
 ## Scaled Dot-Product Attention
 $$\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V$$
 

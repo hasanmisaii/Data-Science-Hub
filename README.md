@@ -10,17 +10,19 @@ A production-ready static documentation site built with **Material for MkDocs** 
   - `clustering.md`
   - `dimensionality-reduction.md`
   - `anomaly-detection.md`
-- **5 Runnable Jupyter Notebooks** under `docs/notebooks/` ready for Google Colab or JupyterLite
+- **Deep Learning & Neural Networks Cheat Sheet** under `docs/06-deep-learning-ai/`:
+  - `neural-networks.md`
+- **6 Runnable Jupyter Notebooks** under `docs/notebooks/` ready for Google Colab or JupyterLite
 - **MathJax v3** LaTeX equation rendering, full-text search, dark/light mode, and global tag filtering (`docs/tags.md`)
 
 ---
 
 ## Option 1: Upload Directly via GitHub Web Interface
 1. Create a new **public** repository on GitHub (e.g., `data-science-hub`).
-2. Extract `data-science-hub.zip` on your computer so you see the `data-science-hub/` folder.
+2. Extract `data-science-hub-v2.zip` on your computer so you see the `data-science-hub/` folder.
 3. On your empty GitHub repository page, click **uploading an existing file**.
 4. Drag and drop **all contents inside** `data-science-hub/` (including `.github`, `docs`, `.gitignore`, `mkdocs.yml`, `README.md`, and `requirements.txt`) into the upload box, then click **Commit changes**.
-   > **Note:** Make sure `.github/workflows/deploy.yml` is included in the upload so automatic deployment works.
+   > **Important:** Browser drag-and-drop sometimes skips hidden folders starting with a dot (like `.github/`). After committing, check that `.github/workflows/deploy.yml` exists in your repo; if not, click **Add file -> Create new file**, name it `.github/workflows/deploy.yml`, and paste its contents.
 
 ## Option 2: Run Locally & Push via Git
 ```bash
@@ -34,7 +36,7 @@ Push to GitHub:
 ```bash
 git init
 git add .
-git commit -m "Initial Data Science Reference Hub"
+git commit -m "Update Data Science Reference Hub with Neural Networks cheat sheet"
 git branch -M main
 git remote add origin https://github.com/<YOUR_USERNAME>/data-science-hub.git
 git push -u origin main
