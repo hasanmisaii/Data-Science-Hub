@@ -1,0 +1,67 @@
+site_name: Data Science Reference & Knowledge Hub
+site_description: End-to-end references, math formulas, interactive cheat sheets, and playbooks for Data Scientists.
+
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+plugins:
+  - search
+  - tags
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home:
+      - Overview: index.md
+      - Tag Directory: tags.md
+  - 01 Coding & SWE: 01-coding-swe/index.md
+  - 02 Data & SQL: 02-data-sql-engineering/index.md
+  - 03 Math & Stats: 03-math-statistics/index.md
+  - 04 Experimentation: 04-experimentation-causal/index.md
+  - 05 ML & Modeling:
+      - Overview: 05-statistical-modeling-ml/index.md
+      - Classification: 05-statistical-modeling-ml/classification.md
+      - Regression: 05-statistical-modeling-ml/regression.md
+      - Clustering: 05-statistical-modeling-ml/clustering.md
+      - Dimensionality Reduction: 05-statistical-modeling-ml/dimensionality-reduction.md
+      - Anomaly Detection: 05-statistical-modeling-ml/anomaly-detection.md
+  - 06 Deep Learning: 06-deep-learning-ai/index.md
+  - 07 MLOps: 07-mlops-storytelling/index.md
+  - Playbooks: playbooks/index.md
